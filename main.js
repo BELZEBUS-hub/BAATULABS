@@ -163,7 +163,7 @@
 
   function startRotator() {
     if (rotTimer || !rotator || getMotionOff() || !heroVisible || document.hidden) return;
-    rotTimer = window.setInterval(rotatePhrase, 3400);
+    rotTimer = window.setInterval(rotatePhrase, 4200);
   }
   function stopRotator() {
     if (rotTimer) window.clearInterval(rotTimer);
@@ -192,7 +192,7 @@
     canvas.width = Math.round(cW * dpr);
     canvas.height = Math.round(cH * dpr);
     ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
-    const count = cW < 640 ? 22 : 46;
+    const count = cW < 640 ? 20 : 36;
     const colors = ['255,253,248', '81,208,246', '255,253,248', '255,160,130'];
     particles = Array.from({ length: count }, () => ({
       x: Math.random() * cW,
