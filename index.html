@@ -3,44 +3,551 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>BaatuLabs - Agents d'intelligence artificielle pour les commerçants</title>
-<meta name="description" content="BaatuLabs conçoit des agents d'intelligence artificielle conversationnels (texte et voix, y compris en wolof) pour aider les commerçants à répondre à leurs clients, prendre des commandes et émettre des factures.">
+<title>BaatuLabs — Agents d'IA conversationnels pour commerçants | Babacar</title>
+<meta name="description" content="BaatuLabs conçoit des assistants conversationnels, en texte et en voix, y compris en wolof, qui répondent aux clients, prennent les commandes et émettent les factures. Découvrez Babacar, l'assistant commercial intelligent sur WhatsApp.">
+<meta name="theme-color" content="#0A1230">
+<link rel="canonical" href="https://belzebus-hub.github.io/BAATULABS/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_SN">
+<meta property="og:site_name" content="BaatuLabs">
+<meta property="og:title" content="BaatuLabs — Des agents d'intelligence artificielle pour les commerçants">
+<meta property="og:description" content="Des assistants conversationnels, en texte et en voix, y compris en wolof, qui répondent aux clients, prennent les commandes et émettent les factures.">
+<meta property="og:url" content="https://belzebus-hub.github.io/BAATULABS/">
+<meta property="og:image" content="https://belzebus-hub.github.io/BAATULABS/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="BaatuLabs — L'intelligence artificielle au service de votre commerce.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="BaatuLabs — Des agents d'intelligence artificielle pour les commerçants">
+<meta name="twitter:description" content="Babacar, l'assistant commercial intelligent : texte et vocaux en wolof et en français, sur WhatsApp.">
+<meta name="twitter:image" content="https://belzebus-hub.github.io/BAATULABS/og-image.png">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="preload" href="fonts/archivo-var-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/space-grotesk-var-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css">
+<script>try{document.documentElement.classList.add('js');if(localStorage.getItem('baatu-motion')==='off')document.documentElement.dataset.motion='off'}catch(e){document.documentElement.classList.add('js')}</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "BaatuLabs",
+  "description": "BaatuLabs conçoit des agents d'intelligence artificielle conversationnels, en texte et en voix, pour les commerçants.",
+  "url": "https://belzebus-hub.github.io/BAATULABS/",
+  "email": "contact.baatulabs@gmail.com",
+  "telephone": "+221774694711",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Quartier Pikine 15M",
+    "addressLocality": "Saint-Louis",
+    "addressCountry": "SN"
+  },
+  "areaServed": "SN",
+  "knowsLanguage": ["fr", "wo"]
+}
+</script>
 </head>
 <body>
-<header>
-  <div class="wrap">
-    <a class="brand" href="index.html">BaatuLabs</a>
-    <nav><a href="#services">Services</a> <a href="#apropos">À propos</a> <a href="#contact">Contact</a></nav>
+<a class="skip-link" href="#contenu">Aller au contenu principal</a>
+
+<div class="scroll-progress" aria-hidden="true"><span id="scroll-progress-bar"></span></div>
+
+<header class="site-header" id="top">
+  <div class="site-header__inner">
+    <a class="brand" href="index.html" aria-label="BaatuLabs — Accueil">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24"><rect x="5.5" y="9.5" width="3" height="7" rx="1.5"/><rect x="10.5" y="6" width="3" height="12" rx="1.5"/><rect x="15.5" y="3.5" width="3" height="13" rx="1.5"/><circle cx="17" cy="19.5" r="1.8" class="brand-dot"/></svg>
+      </span>
+      <span class="brand-name">Baatu<strong>Labs</strong></span>
+    </a>
+
+    <nav class="site-nav" id="site-nav" aria-label="Navigation principale">
+      <a href="#services">Services</a>
+      <a href="#produit">Babacar</a>
+      <a href="#apropos">À propos</a>
+      <a href="#contact">Contact</a>
+      <a class="btn btn--small btn--salmon site-nav__cta" href="https://wa.me/221784355033?text=ESSAI" target="_blank" rel="noopener noreferrer">Écris ESSAI<span class="sr-only"> sur WhatsApp (nouvel onglet)</span></a>
+    </nav>
+
+    <div class="header-actions">
+      <button class="icon-btn motion-toggle" type="button" aria-pressed="false" aria-label="Mettre les animations en pause" title="Mettre les animations en pause">
+        <svg class="icon-pause" viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="5" width="3.5" height="14" rx="1"/><rect x="13.5" y="5" width="3.5" height="14" rx="1"/></svg>
+        <svg class="icon-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg>
+      </button>
+      <a class="btn btn--small btn--salmon header-cta magnetic" href="https://wa.me/221784355033?text=ESSAI" target="_blank" rel="noopener noreferrer">
+        <svg class="icon-wa" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.2a9.7 9.7 0 0 0-8.4 14.6L2.3 21.8l5.1-1.3A9.7 9.7 0 1 0 12 2.2Zm0 1.8a7.9 7.9 0 1 1-4 14.7l-.4-.2-3 .8.8-2.9-.2-.4A7.9 7.9 0 0 1 12 4Zm-3.1 3.7c-.2 0-.5.1-.7.3-.3.3-.9 1-.9 2.2 0 1.3.9 2.5 1 2.7.1.2 1.8 2.9 4.5 3.9 2.2.9 2.7.7 3.2.7.5 0 1.6-.6 1.8-1.3.2-.6.2-1.2.2-1.3-.1-.1-.3-.2-.6-.4l-1.9-.9c-.3-.1-.5-.2-.7.1l-.9 1.1c-.2.2-.3.2-.6.1-.3-.1-1.2-.5-2.3-1.4-.9-.8-1.4-1.8-1.6-2.1-.2-.3 0-.5.1-.6l.5-.6c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2c-.2-.5-.4-.5-.6-.5h-.4Z"/></svg>
+        Écris ESSAI
+      </a>
+      <button class="menu-toggle" type="button" aria-controls="site-nav" aria-expanded="false" aria-label="Ouvrir le menu">
+        <span></span><span></span>
+      </button>
+    </div>
   </div>
 </header>
-<main>
-  <section class="hero"><div class="wrap">
-    <h1>Des agents d'intelligence artificielle pour les commerçants</h1>
-    <p>BaatuLabs conçoit des assistants conversationnels, en texte et en voix, qui répondent aux clients, prennent les commandes et émettent les factures.</p>
-  </div></section>
-  <section id="services"><div class="wrap">
-    <h2>Nos services</h2>
-    <div class="cards">
-      <div class="card"><h3>Agents conversationnels</h3><p>Des assistants qui comprennent les messages écrits et vocaux de vos clients, y compris en wolof, et répondent dans la même langue.</p></div>
-      <div class="card"><h3>Automatisation de la vente</h3><p>Catalogue, commandes, suivi du stock, factures et notifications au commerçant, sans saisie manuelle.</p></div>
-      <div class="card"><h3>Intégration aux messageries</h3><p>Connexion de l'assistant aux canaux de messagerie de votre entreprise, dont WhatsApp via un fournisseur officiel de l'API.</p></div>
+
+<main id="contenu">
+
+  <!-- ============ HERO ============ -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="hero__bg" aria-hidden="true">
+      <span class="aurora aurora--a"></span>
+      <span class="aurora aurora--b"></span>
+      <span class="aurora aurora--c"></span>
+      <div class="hero__grid"></div>
+      <canvas class="hero__canvas" id="particles"></canvas>
     </div>
-  </div></section>
-  <section id="apropos"><div class="wrap">
-    <h2>À propos</h2>
-    <p>BaatuLabs est une entreprise basée à Saint-Louis, au Sénégal. Nous développons des solutions d'intelligence artificielle adaptées aux commerçants et aux langues locales.</p>
-  </div></section>
-  <section id="contact"><div class="wrap">
-    <h2>Contact</h2>
-    <p><strong>BaatuLabs</strong><br>Quartier Pikine 15M, Saint-Louis, Sénégal<br>
-    Téléphone : +221774694711<br>E-mail : <a href="mailto:Lnktagano@gmail.com">Lnktagano@gmail.com</a></p>
-  </div></section>
+
+    <div class="container hero__inner">
+      <div class="hero__copy">
+        <p class="eyebrow eyebrow--dark hero__eyebrow">
+          <span class="pulse-dot" aria-hidden="true"></span>
+          Saint-Louis, Sénégal · IA pour commerçants
+        </p>
+
+        <h1 class="hero-title" id="hero-title">
+          <span class="line"><span class="line-in">Des agents</span></span>
+          <span class="line"><span class="line-in"><span class="grad">d'intelligence</span></span></span>
+          <span class="line"><span class="line-in"><span class="grad">artificielle</span> pour</span></span>
+          <span class="line"><span class="line-in">les commerçants</span></span>
+        </h1>
+
+        <p class="hero-rotator" aria-hidden="true">
+          <span class="hero-rotator__bar"></span>
+          <span class="hero-rotator__track" id="rotator">Ils répondent aux clients.</span>
+        </p>
+
+        <p class="hero__lead">
+          BaatuLabs conçoit des assistants conversationnels, en texte et en voix, qui répondent aux clients, prennent les commandes et émettent les factures.
+        </p>
+
+        <div class="hero__actions">
+          <a class="btn btn--salmon btn--lg magnetic" href="https://wa.me/221784355033?text=ESSAI" target="_blank" rel="noopener noreferrer">
+            <svg class="icon-wa" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.2a9.7 9.7 0 0 0-8.4 14.6L2.3 21.8l5.1-1.3A9.7 9.7 0 1 0 12 2.2Zm0 1.8a7.9 7.9 0 1 1-4 14.7l-.4-.2-3 .8.8-2.9-.2-.4A7.9 7.9 0 0 1 12 4Zm-3.1 3.7c-.2 0-.5.1-.7.3-.3.3-.9 1-.9 2.2 0 1.3.9 2.5 1 2.7.1.2 1.8 2.9 4.5 3.9 2.2.9 2.7.7 3.2.7.5 0 1.6-.6 1.8-1.3.2-.6.2-1.2.2-1.3-.1-.1-.3-.2-.6-.4l-1.9-.9c-.3-.1-.5-.2-.7.1l-.9 1.1c-.2.2-.3.2-.6.1-.3-.1-1.2-.5-2.3-1.4-.9-.8-1.4-1.8-1.6-2.1-.2-.3 0-.5.1-.6l.5-.6c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2c-.2-.5-.4-.5-.6-.5h-.4Z"/></svg>
+            Écris ESSAI sur WhatsApp<span class="sr-only"> (nouvel onglet)</span>
+          </a>
+          <a class="btn btn--ghost btn--lg" href="#produit">
+            Découvrir Babacar
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v14m0 0-5.5-5.5M12 18l5.5-5.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+        </div>
+
+        <ul class="hero__meta" aria-label="Points clés">
+          <li>Texte &amp; voix</li>
+          <li>Wolof &amp; français</li>
+          <li>WhatsApp</li>
+        </ul>
+      </div>
+
+      <div class="hero__stage" aria-hidden="true">
+        <div class="stage-glow"></div>
+        <div class="phone phone--hero tilt">
+          <div class="phone__notch"></div>
+          <div class="phone__screen">
+            <div class="chat-header">
+              <span class="chat-avatar">B</span>
+              <span class="chat-id">
+                <strong>Babacar</strong>
+                <small>Assistant commercial · BaatuLabs</small>
+              </span>
+              <span class="chat-status"><span class="pulse-dot pulse-dot--green"></span></span>
+            </div>
+            <div class="chat-body">
+              <div class="chat-day">Aujourd'hui</div>
+              <div class="bubble bubble--in bubble--delay-1">
+                <span class="bubble-tag">Vocal · wolof</span>
+                <span class="voice">
+                  <span class="voice-play"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z"/></svg></span>
+                  <span class="wave" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span>
+                  <span class="voice-time">0:04</span>
+                </span>
+              </div>
+              <div class="bubble bubble--out bubble--delay-2">
+                <span class="bubble-tag">Réponse vocale · wolof</span>
+                <span class="voice voice--out">
+                  <span class="voice-play"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z"/></svg></span>
+                  <span class="wave wave--cyan" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span>
+                  <span class="voice-time">0:05</span>
+                </span>
+              </div>
+              <div class="bubble bubble--out bubble--card bubble--delay-3">
+                <span class="mini-card__title"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg> Commande enregistrée</span>
+                <span class="mini-card__row"><span>Stock</span><strong>mis à jour</strong></span>
+                <span class="mini-card__row"><span>Facture</span><strong>émise</strong></span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="float-card float-card--a">
+          <span class="float-card__icon"><svg viewBox="0 0 24 24"><path d="M7 3h7l4 4v14H7z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M14 3v4h4M10 12h5M10 16h5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></span>
+          <span><strong>Facture émise</strong><small>envoyée au client</small></span>
+        </div>
+        <div class="float-card float-card--b">
+          <span class="float-card__icon float-card__icon--salmon"><svg viewBox="0 0 24 24"><path d="M18 8a6 6 0 1 0-12 0c0 7-3 7-3 8h18c0-1-3-1-3-8ZM10 20a2.2 2.2 0 0 0 4 0" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+          <span><strong>Commerçant notifié</strong><small>commande &amp; facture</small></span>
+        </div>
+      </div>
+    </div>
+
+    <a class="hero__scroll" href="#services" aria-label="Faire défiler vers les services">
+      <span class="hero__scroll-line" aria-hidden="true"></span>
+      Défiler
+    </a>
+  </section>
+
+  <!-- ============ MARQUEE ============ -->
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee__track">
+      <span class="marquee__group">
+        <span>Agents conversationnels</span><i>✦</i>
+        <span>Texte &amp; voix</span><i>✦</i>
+        <span>Wolof &amp; français</span><i>✦</i>
+        <span>Commandes</span><i>✦</i>
+        <span>Stock</span><i>✦</i>
+        <span>Factures</span><i>✦</i>
+        <span>WhatsApp</span><i>✦</i>
+      </span>
+      <span class="marquee__group">
+        <span>Agents conversationnels</span><i>✦</i>
+        <span>Texte &amp; voix</span><i>✦</i>
+        <span>Wolof &amp; français</span><i>✦</i>
+        <span>Commandes</span><i>✦</i>
+        <span>Stock</span><i>✦</i>
+        <span>Factures</span><i>✦</i>
+        <span>WhatsApp</span><i>✦</i>
+      </span>
+    </div>
+  </div>
+
+  <!-- ============ SERVICES ============ -->
+  <section class="section section--light services" id="services" aria-labelledby="services-title">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow" data-reveal><span class="eyebrow__num">01</span> Nos services</p>
+        <div class="section-head__row">
+          <h2 class="section-title" id="services-title" data-reveal>
+            Trois services pour faire tourner <span class="mark mark--blue">votre commerce</span>.
+          </h2>
+          <p class="section-lead" data-reveal>
+            Des briques simples, pensées pour les commerçants : comprendre les clients, automatiser la vente et rester connecté à vos messageries.
+          </p>
+        </div>
+      </div>
+
+      <div class="cards">
+        <article class="service-card" data-reveal data-accent="blue">
+          <div class="service-card__top">
+            <span class="service-card__num">01</span>
+            <span class="service-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 32 32"><path d="M6 7.5h16a3.5 3.5 0 0 1 3.5 3.5v7A3.5 3.5 0 0 1 22 21.5h-7.2L9.5 26v-4.5H6A3.5 3.5 0 0 1 2.5 18v-7A3.5 3.5 0 0 1 6 7.5Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M10 14.5v2M14 11.5v8M18 13v5M22 14.5v2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+            </span>
+          </div>
+          <h3>Agents conversationnels</h3>
+          <p>Des assistants qui comprennent les messages écrits et vocaux de vos clients, y compris en wolof, et répondent dans la même langue.</p>
+          <ul class="tags" aria-label="Mots-clés">
+            <li>Texte &amp; voix</li>
+            <li>Wolof</li>
+            <li>Même langue</li>
+          </ul>
+          <span class="service-card__ghost" aria-hidden="true">01</span>
+        </article>
+
+        <article class="service-card" data-reveal data-accent="cyan">
+          <div class="service-card__top">
+            <span class="service-card__num">02</span>
+            <span class="service-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 32 32"><path d="M7 4.5h13l5 5v18H7z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M20 4.5v5h5M11.5 14h9M11.5 18.5h9M11.5 23h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+            </span>
+          </div>
+          <h3>Automatisation de la vente</h3>
+          <p>Catalogue, commandes, suivi du stock, factures et notifications au commerçant, sans saisie manuelle.</p>
+          <ul class="tags" aria-label="Mots-clés">
+            <li>Catalogue</li>
+            <li>Commandes</li>
+            <li>Stock</li>
+            <li>Factures</li>
+          </ul>
+          <span class="service-card__ghost" aria-hidden="true">02</span>
+        </article>
+
+        <article class="service-card" data-reveal data-accent="salmon">
+          <div class="service-card__top">
+            <span class="service-card__num">03</span>
+            <span class="service-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 32 32"><rect x="3.5" y="7.5" width="13" height="10" rx="3" fill="none" stroke="currentColor" stroke-width="2"/><path d="M8 17.5 6.5 22l5-4.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><rect x="15.5" y="14.5" width="13" height="10" rx="3" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 12.5h3.5a3 3 0 0 1 3 3v-1M20 12.5h-3.5a3 3 0 0 0-3 3v1" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" transform="translate(2 -2)"/></svg>
+            </span>
+          </div>
+          <h3>Intégration aux messageries</h3>
+          <p>Connexion de l'assistant aux canaux de messagerie de votre entreprise, dont WhatsApp via un fournisseur officiel de l'API.</p>
+          <ul class="tags" aria-label="Mots-clés">
+            <li>Messageries</li>
+            <li>WhatsApp</li>
+            <li>API officielle</li>
+          </ul>
+          <span class="service-card__ghost" aria-hidden="true">03</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PRODUIT : BABACAR ============ -->
+  <section class="section section--dark product" id="produit" aria-labelledby="produit-title">
+    <div class="product__bg" aria-hidden="true">
+      <span class="aurora aurora--d"></span>
+      <span class="aurora aurora--e"></span>
+      <div class="product__rings"></div>
+    </div>
+
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow eyebrow--dark" data-reveal><span class="eyebrow__num">02</span> Le produit</p>
+        <div class="section-head__row">
+          <h2 class="section-title" id="produit-title" data-reveal>
+            <span class="mark mark--cyan">Babacar</span>, l'assistant commercial intelligent.
+          </h2>
+          <p class="section-lead" data-reveal>
+            Il comprend le texte et les vocaux, en wolof comme en français, et travaille sur WhatsApp. Suivez le parcours d'une commande.
+          </p>
+        </div>
+      </div>
+
+      <div class="product__grid">
+        <div class="demo-stage" data-reveal>
+          <div class="demo-orbit" aria-hidden="true"></div>
+          <div class="demo" id="demo">
+            <div class="phone phone--demo tilt">
+              <div class="phone__notch"></div>
+              <div class="phone__screen">
+                <div class="chat-header">
+                  <span class="chat-avatar">B</span>
+                  <span class="chat-id">
+                    <strong>Babacar</strong>
+                    <small>Assistant commercial · BaatuLabs</small>
+                  </span>
+                  <span class="chat-badge">WhatsApp</span>
+                </div>
+                <div class="chat-body">
+                  <div class="chat-day">Aujourd'hui</div>
+
+                  <div class="demo-step" data-step="1">
+                    <div class="bubble bubble--in">
+                      <span class="bubble-tag">Client · vocal en wolof</span>
+                      <span class="voice">
+                        <span class="voice-play"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z"/></svg></span>
+                        <span class="wave" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span>
+                        <span class="voice-time">0:04</span>
+                      </span>
+                    </div>
+                  </div>
+
+                  <div class="demo-step" data-step="2">
+                    <div class="typing" aria-hidden="true"><span></span><span></span><span></span></div>
+                    <div class="bubble bubble--out">
+                      <span class="bubble-tag">Babacar · réponse vocale en wolof</span>
+                      <span class="voice voice--out">
+                        <span class="voice-play"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z"/></svg></span>
+                        <span class="wave wave--cyan" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span>
+                        <span class="voice-time">0:05</span>
+                      </span>
+                    </div>
+                  </div>
+
+                  <div class="demo-step" data-step="3">
+                    <div class="bubble bubble--out bubble--card">
+                      <span class="mini-card__title"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg> Commande enregistrée</span>
+                      <span class="mini-card__row"><span>Catalogue</span><strong>vérifié</strong></span>
+                      <span class="mini-card__row"><span>Stock</span><strong>mis à jour</strong></span>
+                    </div>
+                  </div>
+
+                  <div class="demo-step" data-step="4">
+                    <div class="bubble bubble--out bubble--card">
+                      <span class="mini-card__title"><svg viewBox="0 0 24 24"><path d="M7 3h7l4 4v14H7z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M14 3v4h4M10 12h5M10 16h5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg> Facture émise</span>
+                      <span class="mini-card__row"><span>Client</span><strong>facture envoyée</strong></span>
+                      <span class="mini-card__row"><span>Commerçant</span><strong>notifié</strong></span>
+                    </div>
+                  </div>
+                </div>
+                <div class="chat-input" aria-hidden="true">
+                  <span class="chat-input__field">Écrire un message…</span>
+                  <span class="chat-input__mic"><svg viewBox="0 0 24 24"><rect x="9" y="3.5" width="6" height="11" rx="3" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M5.5 11.5a6.5 6.5 0 0 0 13 0M12 18v3" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></span>
+                </div>
+              </div>
+            </div>
+
+            <div class="demo-float" aria-hidden="true">
+              <span class="float-card__icon float-card__icon--cyan"><svg viewBox="0 0 24 24"><path d="M4 17V7m6 10V4m6 13v-7m4 7H2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></span>
+              <span><strong>Texte + voix</strong><small>Wolof &amp; français</small></span>
+            </div>
+          </div>
+          <p class="demo-caption">Démonstration illustrée du parcours — aucune donnée réelle.</p>
+        </div>
+
+        <div class="product__steps" data-reveal>
+          <ol class="steps" id="steps">
+            <li class="step" data-step="1">
+              <span class="step__num">01</span>
+              <div class="step__body">
+                <h3>Le client écrit ou envoie un vocal</h3>
+                <p>En wolof ou en français, directement sur WhatsApp.</p>
+              </div>
+            </li>
+            <li class="step" data-step="2">
+              <span class="step__num">02</span>
+              <div class="step__body">
+                <h3>Babacar comprend et répond</h3>
+                <p>Dans la même langue, en texte ou en voix.</p>
+              </div>
+            </li>
+            <li class="step" data-step="3">
+              <span class="step__num">03</span>
+              <div class="step__body">
+                <h3>La commande s'enregistre</h3>
+                <p>Catalogue, stock et commande mis à jour, sans saisie manuelle.</p>
+              </div>
+            </li>
+            <li class="step" data-step="4">
+              <span class="step__num">04</span>
+              <div class="step__body">
+                <h3>La facture part, le commerçant est notifié</h3>
+                <p>Facture émise et notification au commerçant.</p>
+              </div>
+            </li>
+          </ol>
+
+          <div class="product__actions">
+            <a class="btn btn--salmon btn--lg magnetic" href="https://wa.me/221784355033?text=ESSAI" target="_blank" rel="noopener noreferrer">
+              <svg class="icon-wa" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.2a9.7 9.7 0 0 0-8.4 14.6L2.3 21.8l5.1-1.3A9.7 9.7 0 1 0 12 2.2Zm0 1.8a7.9 7.9 0 1 1-4 14.7l-.4-.2-3 .8.8-2.9-.2-.4A7.9 7.9 0 0 1 12 4Zm-3.1 3.7c-.2 0-.5.1-.7.3-.3.3-.9 1-.9 2.2 0 1.3.9 2.5 1 2.7.1.2 1.8 2.9 4.5 3.9 2.2.9 2.7.7 3.2.7.5 0 1.6-.6 1.8-1.3.2-.6.2-1.2.2-1.3-.1-.1-.3-.2-.6-.4l-1.9-.9c-.3-.1-.5-.2-.7.1l-.9 1.1c-.2.2-.3.2-.6.1-.3-.1-1.2-.5-2.3-1.4-.9-.8-1.4-1.8-1.6-2.1-.2-.3 0-.5.1-.6l.5-.6c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2c-.2-.5-.4-.5-.6-.5h-.4Z"/></svg>
+              Écris ESSAI sur WhatsApp<span class="sr-only"> (nouvel onglet)</span>
+            </a>
+            <button class="btn btn--ghost btn--lg replay-btn" type="button" id="replay-demo">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 12a7.5 7.5 0 1 0 2.3-5.4M4.5 4.5v4h4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              Rejouer la démo
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ À PROPOS ============ -->
+  <section class="section section--light about" id="apropos" aria-labelledby="apropos-title">
+    <div class="container about__grid">
+      <div class="about__visual" data-reveal aria-hidden="true">
+        <div class="about__badge">
+          <svg viewBox="0 0 200 200" class="about__ring">
+            <defs><path id="circle-path" d="M100,100 m-78,0 a78,78 0 1,1 156,0 a78,78 0 1,1 -156,0"/></defs>
+            <text><textPath href="#circle-path" startOffset="0%">SAINT-LOUIS · SÉNÉGAL · LANGUES LOCALES · IA POUR LE COMMERCE · </textPath></text>
+          </svg>
+          <div class="about__core">
+            <span class="about__pin"><svg viewBox="0 0 24 24"><path d="M12 21s6.5-5.6 6.5-10.5a6.5 6.5 0 1 0-13 0C5.5 15.4 12 21 12 21Z" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="10.5" r="2.4" fill="currentColor"/></svg></span>
+            <strong>Saint-Louis</strong>
+            <small>16.03° N · 16.48° O</small>
+          </div>
+        </div>
+        <p class="about__coords">Quartier Pikine 15M<br>Saint-Louis, Sénégal</p>
+      </div>
+
+      <div class="about__copy">
+        <p class="eyebrow" data-reveal><span class="eyebrow__num">03</span> À propos</p>
+        <h2 class="section-title about__title" id="apropos-title" data-reveal>
+          Construit à <span class="mark mark--salmon">Saint-Louis</span>, pour les commerçants.
+        </h2>
+        <blockquote class="about__quote" data-reveal>
+          <p>BaatuLabs est une entreprise basée à Saint-Louis, au Sénégal. Nous développons des solutions d'intelligence artificielle adaptées aux commerçants et aux langues locales.</p>
+        </blockquote>
+        <ul class="about__facts" data-reveal>
+          <li><strong>Saint-Louis, Sénégal</strong><span>Notre base</span></li>
+          <li><strong>Commerçants</strong><span>Notre priorité</span></li>
+          <li><strong>Langues locales</strong><span>Notre exigence</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CONTACT ============ -->
+  <section class="section section--light contact" id="contact" aria-labelledby="contact-title">
+    <div class="container">
+      <div class="contact__panel" data-reveal>
+        <div class="contact__bg" aria-hidden="true">
+          <span class="aurora aurora--f"></span>
+        </div>
+        <div class="contact__main">
+          <p class="eyebrow eyebrow--dark"><span class="eyebrow__num">04</span> Contact</p>
+          <h2 class="section-title" id="contact-title">Parlons de <span class="mark mark--cyan">votre commerce</span>.</h2>
+          <p class="contact__lead">Le plus simple pour découvrir Babacar : écrivez <strong>ESSAI</strong> sur WhatsApp.</p>
+          <a class="btn btn--salmon btn--xl magnetic" href="https://wa.me/221784355033?text=ESSAI" target="_blank" rel="noopener noreferrer">
+            <svg class="icon-wa" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.2a9.7 9.7 0 0 0-8.4 14.6L2.3 21.8l5.1-1.3A9.7 9.7 0 1 0 12 2.2Zm0 1.8a7.9 7.9 0 1 1-4 14.7l-.4-.2-3 .8.8-2.9-.2-.4A7.9 7.9 0 0 1 12 4Zm-3.1 3.7c-.2 0-.5.1-.7.3-.3.3-.9 1-.9 2.2 0 1.3.9 2.5 1 2.7.1.2 1.8 2.9 4.5 3.9 2.2.9 2.7.7 3.2.7.5 0 1.6-.6 1.8-1.3.2-.6.2-1.2.2-1.3-.1-.1-.3-.2-.6-.4l-1.9-.9c-.3-.1-.5-.2-.7.1l-.9 1.1c-.2.2-.3.2-.6.1-.3-.1-1.2-.5-2.3-1.4-.9-.8-1.4-1.8-1.6-2.1-.2-.3 0-.5.1-.6l.5-.6c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2c-.2-.5-.4-.5-.6-.5h-.4Z"/></svg>
+            Écris ESSAI sur WhatsApp<span class="sr-only"> (nouvel onglet)</span>
+          </a>
+        </div>
+
+        <address class="contact__cards">
+          <div class="contact-card">
+            <span class="contact-card__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 21s6.5-5.6 6.5-10.5a6.5 6.5 0 1 0-13 0C5.5 15.4 12 21 12 21Z" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="10.5" r="2.4" fill="currentColor"/></svg></span>
+            <div>
+              <span class="contact-card__label">Adresse</span>
+              <p><strong>BaatuLabs</strong><br>Quartier Pikine 15M<br>Saint-Louis, Sénégal</p>
+            </div>
+          </div>
+          <div class="contact-card">
+            <span class="contact-card__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6.5 3.5h3l1.5 4-2 1.5a12 12 0 0 0 6 6l1.5-2 4 1.5v3a2 2 0 0 1-2.2 2A16.5 16.5 0 0 1 4.5 5.7a2 2 0 0 1 2-2.2Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg></span>
+            <div>
+              <span class="contact-card__label">Téléphone</span>
+              <p><a class="link-underline" href="tel:+221774694711">+221774694711</a></p>
+            </div>
+          </div>
+          <div class="contact-card">
+            <span class="contact-card__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="5.5" width="18" height="13" rx="3" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="m4.5 8 7.5 5.5L19.5 8" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+            <div>
+              <span class="contact-card__label">E-mail</span>
+              <p><a class="link-underline" href="mailto:contact.baatulabs@gmail.com">contact.baatulabs@gmail.com</a></p>
+            </div>
+          </div>
+        </address>
+      </div>
+    </div>
+  </section>
+
 </main>
-<footer><div class="wrap">
-  <p>BaatuLabs - ENTREPRISE INDIVIDUELLE - RCCM : SN.STL.2026.A.3131 - NINEA : 013510369<br>
-  Quartier Pikine 15M, Saint-Louis, Sénégal - Lnktagano@gmail.com</p>
-  <p><a href="privacy.html">Politique de confidentialité</a> - <a href="terms.html">Conditions d'utilisation</a></p>
-</div></footer>
+
+<footer class="site-footer">
+  <div class="container site-footer__inner">
+    <div class="site-footer__top">
+      <a class="brand brand--footer" href="#top" aria-label="BaatuLabs — Retour en haut">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><rect x="5.5" y="9.5" width="3" height="7" rx="1.5"/><rect x="10.5" y="6" width="3" height="12" rx="1.5"/><rect x="15.5" y="3.5" width="3" height="13" rx="1.5"/><circle cx="17" cy="19.5" r="1.8" class="brand-dot"/></svg>
+        </span>
+        <span class="brand-name">Baatu<strong>Labs</strong></span>
+      </a>
+      <p class="site-footer__tagline">L'intelligence artificielle au service de votre commerce.</p>
+      <nav class="site-footer__nav" aria-label="Navigation de pied de page">
+        <a href="#services">Services</a>
+        <a href="#produit">Babacar</a>
+        <a href="#apropos">À propos</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+
+    <div class="site-footer__legal">
+      <p>BaatuLabs - ENTREPRISE INDIVIDUELLE - RCCM : SN.STL.2026.A.3131 - NINEA : 013510369</p>
+      <p>Quartier Pikine 15M, Saint-Louis, Sénégal - <a href="mailto:contact.baatulabs@gmail.com">contact.baatulabs@gmail.com</a></p>
+      <p class="site-footer__links">
+        <a href="privacy.html">Politique de confidentialité</a>
+        <span aria-hidden="true">–</span>
+        <a href="terms.html">Conditions d'utilisation</a>
+      </p>
+    </div>
+
+    <div class="site-footer__bottom">
+      <p>© 2026 BaatuLabs. Tous droits réservés.</p>
+      <a class="back-top" href="#top">Retour en haut
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20V6m0 0-5.5 5.5M12 6l5.5 5.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </a>
+    </div>
+    <div class="site-footer__word" aria-hidden="true">BaatuLabs</div>
+  </div>
+</footer>
+
+<script src="main.js" defer></script>
 </body>
 </html>

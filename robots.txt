@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://belzebus-hub.github.io/BAATULABS/sitemap.xml
